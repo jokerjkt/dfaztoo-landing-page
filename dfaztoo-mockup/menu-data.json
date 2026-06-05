@@ -1,0 +1,141 @@
+{
+  "business": "D'Faztoo Pasta & Pastry",
+  "slogan": "Rasa Elite, Bayar Ngirit",
+  "location": "Pesona Permata Gading 2/HH-11, Bluru Kidul, Sidoarjo",
+  "whatsapp": "0817-0393-5133",
+  "instagram": "@rizma_dfaztoo",
+  "halal_cert": "35410022552430525",
+  "price_range": "15K-35K IDR",
+  "menu": [
+    {
+      "name": "Spaghetti Vongole",
+      "price": "15K",
+      "ingredients": "Spaghetti, clams, lemon, dry chili, parsley",
+      "description": "Classic spaghetti with fresh clams (vongole) available in Original (Italian seasoning) or Spicy Blackpepper variants.",
+      "weight": "150 gr / 250 gr",
+      "heating": "Heat in microwave at 165°C for 5 minutes",
+      "tags": ["Best Seller"],
+      "source": "1, 2"
+    },
+    {
+      "name": "Triple Combo",
+      "price": "18K",
+      "ingredients": "Macaroni, carbonara sauce, potato wedges, beef sausage, bolognese sauce, mozzarella",
+      "description": "A combination of carbonara macaroni, crunchy potato wedges, and fried sausage topped with bolognese sauce and melted mozzarella.",
+      "weight": "150 gr / 250 gr",
+      "heating": "Heat in microwave at 165°C for 5 minutes",
+      "tags": ["Must Try"],
+      "source": "1-3"
+    },
+    {
+      "name": "Croissant Hotdogs",
+      "price": "20K",
+      "ingredients": "Danish pastry, beef sausage, bolognese sauce, cheese sauce, mozzarella",
+      "description": "A croissant pastry filled with bolognese sauce, cheese sauce, and fried sausage topped with melted mozzarella.",
+      "weight": "150 gr / 250 gr",
+      "heating": "Heat in microwave at 165°C for 5 minutes",
+      "tags": ["Must Try"],
+      "source": "2, 4, 5"
+    },
+    {
+      "name": "Chicken Sausage Black Pepper",
+      "price": "25K",
+      "ingredients": "Chicken sausage, black pepper sauce, mashed potatoes / wedges / waffles, eggs",
+      "description": "English Breakfast series featuring chicken sausage with black pepper sauce and potato sides.",
+      "weight": "-",
+      "heating": "Heat in microwave at 125°C for 5 minutes",
+      "tags": [],
+      "source": "2"
+    },
+    {
+      "name": "Spaghetti Brulee",
+      "price": "-",
+      "ingredients": "Spaghetti, bolognese sauce, bechamel sauce, mozzarella",
+      "description": "Baked bolognese spaghetti topped with a layer of creamy bechamel sauce and mozzarella.",
+      "weight": "200 gr / 300 gr",
+      "heating": "Heat in microwave at 165°C for 5 minutes",
+      "tags": [],
+      "source": "2"
+    },
+    {
+      "name": "Penne Spicy Tuna",
+      "price": "-",
+      "ingredients": "Penne pasta, canned tuna, tomato sauce, chili oil, cheddar cheese, parsley",
+      "description": "Sautéed penne pasta with spicy tuna sauce, topped with cheddar cheese and parsley.",
+      "weight": "150 gr / 250 gr",
+      "heating": "Heat in microwave at 165°C for 5 minutes",
+      "tags": [],
+      "source": "2, 6"
+    },
+    {
+      "name": "Lasagna Kerang",
+      "price": "-",
+      "ingredients": "Lasagna pasta, bamboo clams, marinara sauce, bechamel sauce, lemon zest, mozzarella",
+      "description": "Baked lasagna layered with clam marinara sauce and creamy bechamel, topped with lemon zest and mozzarella.",
+      "weight": "150 gr / 250 gr",
+      "heating": "Heat in microwave at 165°C for 5 minutes",
+      "tags": [],
+      "source": "2, 7"
+    },
+    {
+      "name": "Baked Potato Chili n Cheese",
+      "price": "-",
+      "ingredients": "Mashed potato, beef sausage, bolognese sauce, mozzarella",
+      "description": "Savory baked mashed potato filled with bolognese sauce and spicy beef sausage, topped with stretchy mozzarella.",
+      "weight": "150 gr / 250 gr",
+      "heating": "Heat in microwave at 165°C for 5 minutes",
+      "tags": [],
+      "source": "2, 8"
+    },
+    {
+      "name": "Zuppa Soup Kerang",
+      "price": "-",
+      "ingredients": "Puff pastry, bamboo clams, button mushrooms, mixed vegetables, milk, cream",
+      "description": "Creamy clam soup topped with a crunchy puff pastry lid.",
+      "weight": "250 gr",
+      "heating": "Heat in microwave at 165°C for 5 minutes",
+      "tags": [],
+      "source": "2, 9"
+    },
+    {
+      "name": "Mac N' Cheese",
+      "price": "-",
+      "ingredients": "Macaroni, cheese sauce, crunchy smoked beef",
+      "description": "Creamy cheese sauce macaroni topped with crunchy smoked beef bits.",
+      "weight": "200 gr",
+      "heating": "Heat in microwave at 165°C for 5 minutes",
+      "tags": [],
+      "source": "2"
+    },
+    {
+      "name": "Bolognese Beef Puff",
+      "price": "-",
+      "ingredients": "Puff pastry, smoked beef, cornet beef, bolognese sauce",
+      "description": "Crunchy puff pastry filled with generous amounts of smoked beef and savory bolognese sauce.",
+      "weight": "50 gr",
+      "heating": "Heat in microwave at 165°C for 5 minutes",
+      "tags": [],
+      "source": "2, 10"
+    },
+    {
+      "name": "Carbonara Puff",
+      "price": "-",
+      "ingredients": "Puff pastry, smoked beef, button mushrooms, milk, cheddar cheese, cream",
+      "description": "Crunchy puff pastry filled with creamy and savory carbonara sauce.",
+      "weight": "50 gr",
+      "heating": "Heat in microwave at 165°C for 5 minutes",
+      "tags": [],
+      "source": "2, 11"
+    },
+    {
+      "name": "Croissant Bites Saus Krim Kerang",
+      "price": "-",
+      "ingredients": "Puff pastry, minced bamboo clams, milk, cream cheese, cheddar cheese, lemon zest",
+      "description": "Crunchy croissant bites served with a creamy and cheesy clam dipping sauce.",
+      "weight": "50 gr",
+      "heating": "Heat in microwave at 165°C for 5 minutes",
+      "tags": [],
+      "source": "2, 12"
+    }
+  ]
+}

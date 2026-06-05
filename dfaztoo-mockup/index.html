@@ -3,192 +3,355 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>D'Faztoo - Pasta & Pastry Premium Sidoarjo</title>
-    <meta name="description" content="Nikmati Sensasi Pasta & Pastry Premium Sidoarjo – Mulai dari 15K Saja! Rasa Elite, Bayar Ngirit.">
-    <link rel="icon" type="image/png" href="logo-dfaztoo.png">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <title>D'Faztoo - Pasta & Pastry Sidoarjo</title>
     <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <!-- Floating WhatsApp Button -->
-    <a href="https://wa.me/6281703935133?text=Halo%20D%27faztoo!%20Saya%20tergoda%20dengan%20menunya.%20Saya%20ingin%20Pre-Order:%20Nama%20[...],%20Menu%20pesanan%20[...],%20Pilihan%20Berat%20(150gr/250gr)%20[...],%20Alamat/Ambil%20di%20CFD%20[...]." 
-       class="whatsapp-float" target="_blank">
-        <svg viewBox="0 0 32 32" fill="white">
-            <path d="M16.004 0h-.008C7.174 0 0 7.176 0 16c0 3.5 1.128 6.744 3.046 9.378L1.054 31.29l6.118-1.958A15.912 15.912 0 0016.004 32C24.826 32 32 24.822 32 16S24.826 0 16.004 0zm9.31 22.594c-.39 1.1-1.932 2.014-3.168 2.28-.84.18-1.936.322-5.658-1.216-4.764-1.966-7.824-6.79-8.064-7.104-.23-.314-1.896-2.524-1.896-4.814s1.2-3.414 1.626-3.882c.39-.428.924-.566 1.23-.566.15 0 .284.008.406.014.416.018.624.042.894.67.336.78 1.148 2.796 1.246 2.994.098.198.196.464.066.734-.12.28-.24.454-.448.714-.208.26-.396.46-.604.74-.186.24-.39.5-.162.94.228.44 1.016 1.678 2.178 2.72 1.494 1.34 2.694 1.756 3.158 1.946.39.16.656.134.894-.078.24-.214 1.02-1.188 1.294-1.604.274-.416.548-.346.924-.208.378.138 2.394 1.13 2.804 1.336.41.206.682.308.784.478.102.17.102.984-.288 2.084z"/>
-        </svg>
-        <span class="whatsapp-text">PESAN SEKARANG</span>
-    </a>
-
-    <!-- Header -->
-    <header class="header">
-        <div class="container">
-            <a href="#"><img src="logo-dfaztoo.png" alt="D'Faztoo Logo" class="logo"></a>
-            <nav>
-                <a href="#menu">Menu</a>
-                <a href="#tentang">Tentang</a>
-                <a href="#kontak">Kontak</a>
-            </nav>
-        </div>
-    </header>
-
     <!-- Hero Section -->
     <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1>Nikmati Sensasi Pasta & Pastry Premium Sidoarjo – Mulai dari <span class="highlight">15K Saja!</span></h1>
-                <p class="subtitle">"Rasa Elite, Bayar Ngirit". Rasakan kelezatan saus creamy dan keju melted standar restoran yang Halal dan ramah di kantong.</p>
-                <a href="https://wa.me/6281703935133?text=Halo%20D'Faztoo!%20Saya%20tergoda%20dengan%20menunya.%20Saya%20ingin%20Pre-Order:%20Nama%20[...],%20Menu%20pesanan%20[...],%20Pilihan%20Berat%20(150gr/250gr)%20[...],%20Alamat/Ambil%20di%20CFD%20[...]." 
-                   class="cta-button">
-                    🔥 PESAN PRE-ORDER SEKARANG VIA WA
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <img src="logo-dfaztoo.png" alt="D'Faztoo Logo" class="logo">
+            <h1>Pasta & Pastry</h1>
+            <p class="tagline">Rasa Elite, Bayar Ngirit</p>
+            <div class="hero-cta">
+                <a href="#menu" class="btn btn-primary">Lihat Menu</a>
+                <a href="https://wa.me/6281703935133" class="btn btn-whatsapp" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Order Sekarang
                 </a>
             </div>
-            <div class="hero-image">
-                <div class="hero-badge">🔥 BEST SELLER</div>
-                <div class="food-card">
-                    <div class="food-emoji">🍝</div>
-                    <p>Triple Combo with Melted Cheese</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2>Tentang D'Faztoo</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>D'Faztoo menyajikan pasta dan pastry homemade dengan bahan-bahan segar dan berkualitas tinggi. Setiap produk dibuat dengan penuh cinta dan mengutamakan rasa.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-certificate"></i>
+                            <span>Halal Certified</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-fire"></i>
+                            <span>Easy Heat & Serve</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-truck"></i>
+                            <span>Delivery Available</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Menu Section -->
-    <section class="menu-section" id="menu">
+    <section class="menu" id="menu">
         <div class="container">
-            <h2>Menu Andalan / <span class="highlight">Must Try</span></h2>
-            <p class="section-subtitle">3 menu paling populer yang wajib kamu coba!</p>
+            <h2>Menu Kami</h2>
+            <p class="subtitle">Pilihan pasta dan pastry favorit</p>
             
+            <!-- Menu Grid -->
             <div class="menu-grid">
-                <!-- Spaghetti Vongole -->
-                <div class="menu-card">
-                    <div class="menu-badge best-seller">⭐ Best Seller</div>
-                    <div class="menu-emoji">🍝</div>
-                    <h3>Spaghetti Vongole</h3>
-                    <p class="menu-desc">Spaghetti klasik dengan kerang tahu segar</p>
-                    <div class="menu-price">Harga Cuma <strong>15K</strong>!</div>
-                    <a href="https://wa.me/6281703935133?text=Halo%20D'Faztoo!%20Saya%20ingin%20Pre-Order:%20Spaghetti%20Vongole%20(150gr/250gr).%20Nama:%20[...],%20Alamat/Ambil%20di%20CFD%20[...]." 
-                       class="menu-cta">Pesan Sekarang</a>
-                </div>
-
-                <!-- Triple Combo -->
+                <!-- Best Sellers -->
                 <div class="menu-card featured">
-                    <div class="menu-badge must-try">🔥 Must Try</div>
-                    <div class="menu-emoji">🧀</div>
-                    <h3>Triple Combo</h3>
-                    <p class="menu-desc">Pasta macaroni carbonara cheesy, kentang wedges, dan sosis bolognese dengan keju mozarella leleh. Porsi puas!</p>
-                    <div class="menu-price">Hanya <strong>18K</strong>!</div>
-                    <a href="https://wa.me/6281703935133?text=Halo%20D'Faztoo!%20Saya%20ingin%20Pre-Order:%20Triple%20Combo%20(150gr/250gr).%20Nama:%20[...],%20Alamat/Ambil%20di%20CFD%20[...]." 
-                       class="menu-cta">Pesan Sekarang</a>
+                    <div class="card-badge">Best Seller</div>
+                    <div class="card-image">
+                        <img src="product-images/img-000.png" alt="Spaghetti Vongole" onerror="this.style.display='none'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Spaghetti Vongole</h3>
+                        <p class="description">Classic spaghetti dengan fresh clams (vongole), tersedia dalam variant Original (Italian seasoning) atau Spicy Blackpepper.</p>
+                        <div class="ingredients">
+                            <small><strong>Bahan:</strong> Spaghetti, clams, lemon, dry chili, parsley</small>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">15K</span>
+                            <span class="portion">150gr / 250gr</span>
+                        </div>
+                        <div class="heating-info">
+                            <small><i class="fas fa-microwave"></i> Heat in microwave at 165°C for 5 minutes</small>
+                        </div>
+                    </div>
                 </div>
 
-                <!-- Croissant Hotdogs -->
+                <div class="menu-card featured">
+                    <div class="card-badge">Must Try</div>
+                    <div class="card-image">
+                        <img src="product-images/img-002.png" alt="Triple Combo" onerror="this.style.display='none'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Triple Combo</h3>
+                        <p class="description">Kombinasi carbonara macaroni, crunchy potato wedges, dan fried sausage dengan bolognese sauce dan melted mozzarella.</p>
+                        <div class="ingredients">
+                            <small><strong>Bahan:</strong> Macaroni, carbonara sauce, potato wedges, beef sausage, bolognese sauce, mozzarella</small>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">18K</span>
+                            <span class="portion">150gr / 250gr</span>
+                        </div>
+                        <div class="heating-info">
+                            <small><i class="fas fa-microwave"></i> Heat in microwave at 165°C for 5 minutes</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card featured">
+                    <div class="card-badge">Must Try</div>
+                    <div class="card-image">
+                        <img src="product-images/img-004.png" alt="Croissant Hotdogs" onerror="this.style.display='none'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Croissant Hotdogs</h3>
+                        <p class="description">Croissant pastry filled dengan bolognese sauce, cheese sauce, dan fried sausage dengan melted mozzarella.</p>
+                        <div class="ingredients">
+                            <small><strong>Bahan:</strong> Danish pastry, beef sausage, bolognese sauce, cheese sauce, mozzarella</small>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">20K</span>
+                            <span class="portion">150gr / 250gr</span>
+                        </div>
+                        <div class="heating-info">
+                            <small><i class="fas fa-microwave"></i> Heat in microwave at 165°C for 5 minutes</small>
+                        </div>
+                    </div>
+                </div>
+
                 <div class="menu-card">
-                    <div class="menu-badge new">🥐 Pastry</div>
-                    <div class="menu-emoji">🌭</div>
-                    <h3>Croissant Hotdogs</h3>
-                    <p class="menu-desc">Pastry renyah dengan sosis, saus bolognese, dan siraman saus keju</p>
-                    <div class="menu-price">Hanya <strong>20K</strong>!</div>
-                    <a href="https://wa.me/6281703935133?text=Halo%20D'Faztoo!%20Saya%20ingin%20Pre-Order:%20Croissant%20Hotdogs%20(150gr/250gr).%20Nama:%20[...],%20Alamat/Ambil%20di%20CFD%20[...]." 
-                       class="menu-cta">Pesan Sekarang</a>
+                    <div class="card-image">
+                        <img src="product-images/img-006.png" alt="Chicken Sausage Black Pepper" onerror="this.style.display='none'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Chicken Sausage Black Pepper</h3>
+                        <p class="description">English Breakfast series dengan chicken sausage, black pepper sauce, dan potato sides.</p>
+                        <div class="ingredients">
+                            <small><strong>Bahan:</strong> Chicken sausage, black pepper sauce, mashed/wedges/waffles, eggs</small>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">25K</span>
+                            <span class="portion">-</span>
+                        </div>
+                        <div class="heating-info">
+                            <small><i class="fas fa-microwave"></i> Heat in microwave at 125°C for 5 minutes</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="product-images/img-008.png" alt="Spaghetti Brulee" onerror="this.style.display='none'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Spaghetti Brulee</h3>
+                        <p class="description">Baked bolognese spaghetti dengan creamy bechamel sauce dan mozzarella.</p>
+                        <div class="ingredients">
+                            <small><strong>Bahan:</strong> Spaghetti, bolognese sauce, bechamel sauce, mozzarella</small>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">Hubungi Kami</span>
+                            <span class="portion">200gr / 300gr</span>
+                        </div>
+                        <div class="heating-info">
+                            <small><i class="fas fa-microwave"></i> Heat in microwave at 165°C for 5 minutes</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="product-images/img-010.png" alt="Penne Spicy Tuna" onerror="this.style.display='none'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Penne Spicy Tuna</h3>
+                        <p class="description">Sautéed penne pasta dengan spicy tuna sauce, topped dengan cheddar cheese dan parsley.</p>
+                        <div class="ingredients">
+                            <small><strong>Bahan:</strong> Penne pasta, canned tuna, tomato sauce, chili oil, cheddar cheese, parsley</small>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">Hubungi Kami</span>
+                            <span class="portion">150gr / 250gr</span>
+                        </div>
+                        <div class="heating-info">
+                            <small><i class="fas fa-microwave"></i> Heat in microwave at 165°C for 5 minutes</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="product-images/img-012.png" alt="Lasagna Kerang" onerror="this.style.display='none'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Lasagna Kerang</h3>
+                        <p class="description">Baked lasagna dengan clam marinara sauce dan creamy bechamel, topped lemon zest dan mozzarella.</p>
+                        <div class="ingredients">
+                            <small><strong>Bahan:</strong> Lasagna pasta, bamboo clams, marinara sauce, bechamel, lemon zest, mozzarella</small>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">Hubungi Kami</span>
+                            <span class="portion">150gr / 250gr</span>
+                        </div>
+                        <div class="heating-info">
+                            <small><i class="fas fa-microwave"></i> Heat in microwave at 165°C for 5 minutes</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="product-images/img-014.png" alt="Baked Potato Chili n Cheese" onerror="this.style.display='none'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Baked Potato Chili n Cheese</h3>
+                        <p class="description">Savory baked mashed potato dengan bolognese sauce dan spicy beef sausage, topped stretchy mozzarella.</p>
+                        <div class="ingredients">
+                            <small><strong>Bahan:</strong> Mashed potato, beef sausage, bolognese sauce, mozzarella</small>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">Hubungi Kami</span>
+                            <span class="portion">150gr / 250gr</span>
+                        </div>
+                        <div class="heating-info">
+                            <small><i class="fas fa-microwave"></i> Heat in microwave at 165°C for 5 minutes</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="product-images/img-016.png" alt="Zuppa Soup Kerang" onerror="this.style.display='none'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Zuppa Soup Kerang</h3>
+                        <p class="description">Creamy clam soup dengan crunchy puff pastry lid.</p>
+                        <div class="ingredients">
+                            <small><strong>Bahan:</strong> Puff pastry, bamboo clams, button mushrooms, mixed vegetables, milk, cream</small>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">Hubungi Kami</span>
+                            <span class="portion">250gr</span>
+                        </div>
+                        <div class="heating-info">
+                            <small><i class="fas fa-microwave"></i> Heat in microwave at 165°C for 5 minutes</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="product-images/img-000.png" alt="Mac N' Cheese" onerror="this.style.display='none'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Mac N' Cheese</h3>
+                        <p class="description">Creamy cheese sauce macaroni dengan crunchy smoked beef bits.</p>
+                        <div class="ingredients">
+                            <small><strong>Bahan:</strong> Macaroni, cheese sauce, crunchy smoked beef</small>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">Hubungi Kami</span>
+                            <span class="portion">200gr</span>
+                        </div>
+                        <div class="heating-info">
+                            <small><i class="fas fa-microwave"></i> Heat in microwave at 165°C for 5 minutes</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="product-images/img-002.png" alt="Bolognese Beef Puff" onerror="this.style.display='none'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Bolognese Beef Puff</h3>
+                        <p class="description">Crunchy puff pastry dengan smoked beef dan savory bolognese sauce.</p>
+                        <div class="ingredients">
+                            <small><strong>Bahan:</strong> Puff pastry, smoked beef, cornet beef, bolognese sauce</small>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">Hubungi Kami</span>
+                            <span class="portion">50gr</span>
+                        </div>
+                        <div class="heating-info">
+                            <small><i class="fas fa-microwave"></i> Heat in microwave at 165°C for 5 minutes</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="product-images/img-004.png" alt="Carbonara Puff" onerror="this.style.display='none'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Carbonara Puff</h3>
+                        <p class="description">Crunchy puff pastry dengan creamy dan savory carbonara sauce.</p>
+                        <div class="ingredients">
+                            <small><strong>Bahan:</strong> Puff pastry, smoked beef, button mushrooms, milk, cheddar cheese, cream</small>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">Hubungi Kami</span>
+                            <span class="portion">50gr</span>
+                        </div>
+                        <div class="heating-info">
+                            <small><i class="fas fa-microwave"></i> Heat in microwave at 165°C for 5 minutes</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="product-images/img-006.png" alt="Croissant Bites Saus Krim Kerang" onerror="this.style.display='none'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Croissant Bites Saus Krim Kerang</h3>
+                        <p class="description">Crunchy croissant bites dengan creamy cheesy clam dipping sauce.</p>
+                        <div class="ingredients">
+                            <small><strong>Bahan:</strong> Puff pastry, minced bamboo clams, milk, cream cheese, cheddar cheese, lemon zest</small>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">Hubungi Kami</span>
+                            <span class="portion">50gr</span>
+                        </div>
+                        <div class="heating-info">
+                            <small><i class="fas fa-microwave"></i> Heat in microwave at 165°C for 5 minutes</small>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- FOMO Section -->
-    <section class="fomo-section">
+    <!-- How to Order -->
+    <section class="how-to-order" id="order">
         <div class="container">
-            <div class="fomo-content">
-                <h2>🔥 Kenapa Harus Beli Sekarang?</h2>
-                <div class="fomo-grid">
-                    <div class="fomo-item">
-                        <div class="fomo-icon">⏰</div>
-                        <h3>Produk Terbatas!</h3>
-                        <p>Dibuat segar dan sangat diminati! Dapatkan secara eksklusif hanya di CFD Alun-alun Sidoarjo atau amankan porsi Anda sekarang melalui Sistem Pre-Order!</p>
-                    </div>
-                    <div class="fomo-item">
-                        <div class="fomo-icon">✨</div>
-                        <h3>Bahan Premium</h3>
-                        <p>Dibuat dengan bahan premium sekelas smoked beef, cream cheese, susu UHT, butter, dan rempah Italia asli (oregano, parsley, basil).</p>
-                    </div>
-                    <div class="fomo-item">
-                        <div class="fomo-icon">📦</div>
-                        <h3>Sangat Praktis!</h3>
-                        <p>Dikirim dalam kemasan aman. Cukup hangatkan di microwave 165°C selama 5 menit untuk rasa seenak makan di restoran!</p>
-                    </div>
+            <h2>Cara Pesan</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Pilih Menu</h3>
+                    <p>Pilih pasta atau pastry favoritmu dari menu kami</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Chat WhatsApp</h3>
+                    <p>Hubungi kami via WhatsApp untuk pesan</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Heat & Enjoy!</h3>
+                    <p>Tinggal panaskan di microwave 5 menit, siap dinikmati!</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Full Catalog Section -->
-    <section class="catalog-section" id="tentang">
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
         <div class="container">
-            <h2>Katalog <span class="highlight">Lengkap</span></h2>
-            <p class="section-subtitle">Pilihan lain untuk sarapan atau ngemil</p>
-            
-            <div class="catalog-tabs">
-                <button class="tab-btn active" onclick="showTab('breakfast')">Menu Sarapan</button>
-                <button class="tab-btn" onclick="showTab('puff')">Seri Puff & Bites</button>
-            </div>
-
-            <div class="catalog-content" id="breakfast">
-                <h3>English Breakfast (25K - 35K)</h3>
-                <ul class="catalog-list">
-                    <li>Chicken Sausage Black Pepper</li>
-                    <li>Salmon Spicy Cheese</li>
-                    <li>Dory Creamy Mushroom</li>
-                </ul>
-            </div>
-
-            <div class="catalog-content" id="puff" style="display:none;">
-                <h3>Seri Puff & Bites (50gr)</h3>
-                <ul class="catalog-list">
-                    <li>Carbonara Puff</li>
-                    <li>Bolognese Beef Puff</li>
-                    <li>Croissant Bites Saus Krim Kerang</li>
-                    <li>Zuppa Soup Kerang</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <!-- Trust Badge Section -->
-    <section class="trust-section" id="kontak">
-        <div class="container">
-            <div class="trust-grid">
-                <div class="trust-item">
-                    <div class="halal-badge">
-                        <div class="halal-icon">☪️</div>
-                        <p>HALAL</p>
-                        <small>ID: 35410022552430525</small>
-                    </div>
-                </div>
-                <div class="trust-item">
-                    <h3>📍 Lokasi Produksi</h3>
-                    <p>Pesona Permata Gading 2/HH-11</p>
-                    <p>Bluru Kidul, Sidoarjo</p>
-                </div>
-                <div class="trust-item">
-                    <h3>📱 Follow Us</h3>
-                    <p>Intip keseruan dan menu terbaru kami di Instagram</p>
-                    <a href="https://instagram.com/rizma_dfaztoo" class="instagram-link" target="_blank">
-                        @rizma_dfaztoo
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <img src="logo-dfaztoo.png" alt="D'Faztoo Logo" class="footer-logo">
-            <p>D'Faztoo Pasta & Pastry - Rasa Elite, Bayar Ngirit</p>
-            <p>© 2026 D'Faztoo. All rights reserved.</p>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
-</body>
-</html>
+            <h2>Hubungi Kami</h2>
+            <div class="contact-grid">
